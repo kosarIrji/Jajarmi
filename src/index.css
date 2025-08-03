@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'modam', sans-serif;
+}
+
+:root {
+  --background: #eed1d1;
+  --sidebar: #630505;
+  --box: #ffffff;
+  --text: #630505;
+  --accent:#B50326;
+  --accent-soft:#8D011D;
+
+}
